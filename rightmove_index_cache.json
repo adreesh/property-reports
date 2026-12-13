@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12 01:55 UTC",
-  "count": 625,
+  "date": "2026-12-13 00:32 UTC",
+  "count": 624,
   "properties": {
     "174690470": {
       "addr": "open",
@@ -10494,24 +10494,6 @@
       "days_added": null,
       "reduced_date": "2026-06-24",
       "days_reduced": 171,
-      "_cached_date": "2026-12-12"
-    },
-    "90879480": {
-      "addr": "open",
-      "price_str": "\u00a3375,000",
-      "beds": 3,
-      "propType": "maisonette",
-      "tenure": "Share of Freehold",
-      "lease_years": null,
-      "postcode": "CR8 5JD",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "Not listed",
-      "gr": "Not listed",
-      "added_date": "2026-10-13",
-      "days_added": 60,
-      "reduced_date": null,
-      "days_reduced": null,
       "_cached_date": "2026-12-12"
     },
     "95798556": {
