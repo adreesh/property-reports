@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20 14:55 UTC",
-  "count": 598,
+  "date": "2026-12-21 18:14 UTC",
+  "count": 593,
   "properties": {
     "174690470": {
       "addr": "open",
@@ -254,24 +254,6 @@
       "days_reduced": 191,
       "_cached_date": "2026-12-20"
     },
-    "170845820": {
-      "addr": "open",
-      "price_str": "\u00a3390,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-07-14",
-      "days_reduced": 159,
-      "_cached_date": "2026-12-20"
-    },
     "172834745": {
       "addr": "open",
       "price_str": "\u00a3300,000",
@@ -521,8 +503,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-08",
-      "days_reduced": 101,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 104,
+      "_cached_date": "2026-12-21"
     },
     "174426440": {
       "addr": "open",
@@ -539,8 +521,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-05-21",
-      "days_reduced": 211,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 214,
+      "_cached_date": "2026-12-21"
     },
     "88503651": {
       "addr": "open",
@@ -555,10 +537,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-05-14",
-      "days_added": 218,
+      "days_added": 221,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "172266824": {
       "addr": "open",
@@ -575,8 +557,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-06-08",
-      "days_reduced": 193,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 196,
+      "_cached_date": "2026-12-21"
     },
     "88287276": {
       "addr": "open",
@@ -593,8 +575,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-07-28",
-      "days_reduced": 143,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 146,
+      "_cached_date": "2026-12-21"
     },
     "174106139": {
       "addr": "open",
@@ -611,8 +593,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-14",
-      "days_reduced": 65,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 68,
+      "_cached_date": "2026-12-21"
     },
     "173625227": {
       "addr": "open",
@@ -629,8 +611,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-02",
-      "days_reduced": 16,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 19,
+      "_cached_date": "2026-12-21"
     },
     "171966359": {
       "addr": "open",
@@ -647,8 +629,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-04-28",
-      "days_reduced": 234,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 237,
+      "_cached_date": "2026-12-21"
     },
     "172440368": {
       "addr": "open",
@@ -665,8 +647,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-04-17",
-      "days_reduced": 245,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 248,
+      "_cached_date": "2026-12-21"
     },
     "174539417": {
       "addr": "open",
@@ -683,8 +665,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-06-04",
-      "days_reduced": 197,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 200,
+      "_cached_date": "2026-12-21"
     },
     "174279680": {
       "addr": "open",
@@ -699,10 +681,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-04-10",
-      "days_added": 252,
+      "days_added": 255,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "172754537": {
       "addr": "open",
@@ -719,8 +701,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-21",
-      "days_reduced": 88,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 91,
+      "_cached_date": "2026-12-21"
     },
     "173798126": {
       "addr": "open",
@@ -737,8 +719,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-09",
-      "days_reduced": 39,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 42,
+      "_cached_date": "2026-12-21"
     },
     "173729519": {
       "addr": "open",
@@ -755,8 +737,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-07-02",
-      "days_reduced": 169,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 172,
+      "_cached_date": "2026-12-21"
     },
     "172368572": {
       "addr": "open",
@@ -773,8 +755,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-03-26",
-      "days_reduced": 267,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 270,
+      "_cached_date": "2026-12-21"
     },
     "160422422": {
       "addr": "open",
@@ -791,8 +773,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-04",
-      "days_reduced": 14,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 17,
+      "_cached_date": "2026-12-21"
     },
     "167005208": {
       "addr": "open",
@@ -809,8 +791,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-07",
-      "days_reduced": 11,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 14,
+      "_cached_date": "2026-12-21"
     },
     "172405787": {
       "addr": "open",
@@ -827,8 +809,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-03-23",
-      "days_reduced": 270,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 273,
+      "_cached_date": "2026-12-21"
     },
     "169836680": {
       "addr": "open",
@@ -845,8 +827,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-06-16",
-      "days_reduced": 185,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 188,
+      "_cached_date": "2026-12-21"
     },
     "87960645": {
       "addr": "open",
@@ -861,10 +843,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-03-11",
-      "days_added": 282,
+      "days_added": 285,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "88641336": {
       "addr": "open",
@@ -881,8 +863,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-02-23",
-      "days_reduced": 298,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 301,
+      "_cached_date": "2026-12-21"
     },
     "172370894": {
       "addr": "open",
@@ -897,10 +879,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-02-18",
-      "days_added": 303,
+      "days_added": 306,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "170617271": {
       "addr": "open",
@@ -917,8 +899,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-02-13",
-      "days_reduced": 308,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 311,
+      "_cached_date": "2026-12-21"
     },
     "171508283": {
       "addr": "open",
@@ -935,8 +917,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-01",
-      "days_reduced": 78,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 81,
+      "_cached_date": "2026-12-21"
     },
     "171109520": {
       "addr": "open",
@@ -953,8 +935,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-07-28",
-      "days_reduced": 143,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 146,
+      "_cached_date": "2026-12-21"
     },
     "169882253": {
       "addr": "open",
@@ -969,10 +951,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2025-12-01",
-      "days_added": 382,
+      "days_added": 385,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "167001089": {
       "addr": "open",
@@ -989,8 +971,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2025-11-01",
-      "days_reduced": 412,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 415,
+      "_cached_date": "2026-12-21"
     },
     "164007080": {
       "addr": "open",
@@ -1007,8 +989,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-04",
-      "days_reduced": 14,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 17,
+      "_cached_date": "2026-12-21"
     },
     "158452586": {
       "addr": "open",
@@ -1025,8 +1007,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-07-28",
-      "days_reduced": 143,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 146,
+      "_cached_date": "2026-12-21"
     },
     "168171869": {
       "addr": "open",
@@ -1043,8 +1025,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-06-10",
-      "days_reduced": 191,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 194,
+      "_cached_date": "2026-12-21"
     },
     "167940212": {
       "addr": "open",
@@ -1059,10 +1041,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2025-10-07",
-      "days_added": 437,
+      "days_added": 440,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "163048610": {
       "addr": "open",
@@ -1079,8 +1061,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2025-09-05",
-      "days_reduced": 469,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 472,
+      "_cached_date": "2026-12-21"
     },
     "163553534": {
       "addr": "open",
@@ -1097,8 +1079,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-07-11",
-      "days_reduced": 160,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 163,
+      "_cached_date": "2026-12-21"
     },
     "165051992": {
       "addr": "open",
@@ -1113,10 +1095,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2024-09-25",
-      "days_added": 814,
+      "days_added": 817,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "89655051": {
       "addr": "open",
@@ -1133,8 +1115,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-07-09",
-      "days_reduced": 162,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 165,
+      "_cached_date": "2026-12-21"
     },
     "89608155": {
       "addr": "open",
@@ -1187,8 +1169,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-08-18",
-      "days_reduced": 122,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 125,
+      "_cached_date": "2026-12-21"
     },
     "89398764": {
       "addr": "open",
@@ -1205,8 +1187,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-16",
-      "days_reduced": 93,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 96,
+      "_cached_date": "2026-12-21"
     },
     "89329644": {
       "addr": "open",
@@ -1239,10 +1221,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-06-04",
-      "days_added": 197,
+      "days_added": 200,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "89227617": {
       "addr": "open",
@@ -1257,10 +1239,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-06-03",
-      "days_added": 198,
+      "days_added": 201,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "89214240": {
       "addr": "open",
@@ -1277,8 +1259,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-08-10",
-      "days_reduced": 130,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 133,
+      "_cached_date": "2026-12-21"
     },
     "89109942": {
       "addr": "open",
@@ -1295,8 +1277,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-08-04",
-      "days_reduced": 136,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 139,
+      "_cached_date": "2026-12-21"
     },
     "88961739": {
       "addr": "open",
@@ -1637,8 +1619,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-07-11",
-      "days_reduced": 160,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 163,
+      "_cached_date": "2026-12-21"
     },
     "89863086": {
       "addr": "open",
@@ -1673,26 +1655,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-28",
-      "days_reduced": 81,
-      "_cached_date": "2026-12-18"
-    },
-    "89939859": {
-      "addr": "open",
-      "price_str": "\u00a3399,500",
-      "beds": 3,
-      "propType": "apartment",
-      "tenure": "Share of Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "Not listed",
-      "gr": "Not listed",
-      "added_date": "2026-06-19",
-      "days_added": 184,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
+      "days_reduced": 84,
+      "_cached_date": "2026-12-21"
     },
     "89976030": {
       "addr": "open",
@@ -1707,10 +1671,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-06-22",
-      "days_added": 179,
+      "days_added": 182,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "145897508": {
       "addr": "open",
@@ -1725,10 +1689,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-05-19",
-      "days_added": 213,
+      "days_added": 216,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "90067599": {
       "addr": "open",
@@ -1745,8 +1709,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-08-21",
-      "days_reduced": 119,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 122,
+      "_cached_date": "2026-12-21"
     },
     "90053118": {
       "addr": "open",
@@ -1763,8 +1727,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-16",
-      "days_reduced": 93,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 96,
+      "_cached_date": "2026-12-21"
     },
     "90095676": {
       "addr": "open",
@@ -1835,8 +1799,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-15",
-      "days_reduced": 64,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 67,
+      "_cached_date": "2026-12-21"
     },
     "90275007": {
       "addr": "open",
@@ -1851,10 +1815,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-06-29",
-      "days_added": 172,
+      "days_added": 175,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "163498772": {
       "addr": "open",
@@ -1889,8 +1853,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-17",
-      "days_reduced": 62,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 65,
+      "_cached_date": "2026-12-21"
     },
     "171238637": {
       "addr": "open",
@@ -1907,8 +1871,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-16",
-      "days_reduced": 93,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 96,
+      "_cached_date": "2026-12-21"
     },
     "90400893": {
       "addr": "open",
@@ -1923,10 +1887,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-07-02",
-      "days_added": 169,
+      "days_added": 172,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "90367635": {
       "addr": "open",
@@ -2015,8 +1979,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-10",
-      "days_reduced": 99,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 102,
+      "_cached_date": "2026-12-21"
     },
     "90623364": {
       "addr": "open",
@@ -2051,8 +2015,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-25",
-      "days_reduced": 84,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 87,
+      "_cached_date": "2026-12-21"
     },
     "90664689": {
       "addr": "open",
@@ -2105,8 +2069,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-08-18",
-      "days_reduced": 122,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 125,
+      "_cached_date": "2026-12-21"
     },
     "90802932": {
       "addr": "open",
@@ -2159,8 +2123,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-12",
-      "days_reduced": 67,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 70,
+      "_cached_date": "2026-12-21"
     },
     "90831891": {
       "addr": "open",
@@ -2195,8 +2159,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-28",
-      "days_reduced": 51,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 54,
+      "_cached_date": "2026-12-21"
     },
     "90921777": {
       "addr": "open",
@@ -2213,8 +2177,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-15",
-      "days_reduced": 64,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 67,
+      "_cached_date": "2026-12-21"
     },
     "90993993": {
       "addr": "open",
@@ -2231,8 +2195,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-24",
-      "days_reduced": 24,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 27,
+      "_cached_date": "2026-12-21"
     },
     "90962127": {
       "addr": "open",
@@ -2249,8 +2213,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-08-18",
-      "days_reduced": 122,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 125,
+      "_cached_date": "2026-12-21"
     },
     "91129842": {
       "addr": "open",
@@ -2267,8 +2231,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-15",
-      "days_reduced": 94,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 97,
+      "_cached_date": "2026-12-21"
     },
     "90530694": {
       "addr": "open",
@@ -2301,10 +2265,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-07-21",
-      "days_added": 150,
+      "days_added": 153,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "173786795": {
       "addr": "open",
@@ -2321,8 +2285,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-06",
-      "days_reduced": 42,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 45,
+      "_cached_date": "2026-12-21"
     },
     "91164870": {
       "addr": "open",
@@ -2357,8 +2321,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-09",
-      "days_reduced": 70,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 73,
+      "_cached_date": "2026-12-21"
     },
     "88234305": {
       "addr": "open",
@@ -2375,8 +2339,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-02",
-      "days_reduced": 107,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 110,
+      "_cached_date": "2026-12-21"
     },
     "91280592": {
       "addr": "open",
@@ -2393,8 +2357,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-11",
-      "days_reduced": 7,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 10,
+      "_cached_date": "2026-12-21"
     },
     "91253634": {
       "addr": "open",
@@ -2447,8 +2411,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-05",
-      "days_reduced": 104,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 107,
+      "_cached_date": "2026-12-21"
     },
     "88597584": {
       "addr": "open",
@@ -2463,10 +2427,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-05-17",
-      "days_added": 215,
+      "days_added": 218,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "91424184": {
       "addr": "open",
@@ -2537,8 +2501,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-10",
-      "days_reduced": 99,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 102,
+      "_cached_date": "2026-12-21"
     },
     "91494906": {
       "addr": "open",
@@ -3044,24 +3008,6 @@
       "days_reduced": 96,
       "_cached_date": "2026-12-20"
     },
-    "160251626": {
-      "addr": "open",
-      "price_str": "\u00a3350,000",
-      "beds": 2,
-      "propType": "maisonette",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-02-02",
-      "days_reduced": 321,
-      "_cached_date": "2026-12-20"
-    },
     "171629255": {
       "addr": "open",
       "price_str": "\u00a3189,750",
@@ -3365,8 +3311,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-04",
-      "days_reduced": 44,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 47,
+      "_cached_date": "2026-12-21"
     },
     "135386945": {
       "addr": "open",
@@ -3383,8 +3329,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-08-10",
-      "days_reduced": 130,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 133,
+      "_cached_date": "2026-12-21"
     },
     "90975933": {
       "addr": "open",
@@ -3401,8 +3347,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-09",
-      "days_reduced": 70,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 73,
+      "_cached_date": "2026-12-21"
     },
     "89840853": {
       "addr": "open",
@@ -3419,8 +3365,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-29",
-      "days_reduced": 80,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 83,
+      "_cached_date": "2026-12-21"
     },
     "91649421": {
       "addr": "open",
@@ -3489,10 +3435,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-08-07",
-      "days_added": 133,
+      "days_added": 136,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "91794744": {
       "addr": "open",
@@ -3527,8 +3473,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-22",
-      "days_reduced": 57,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 60,
+      "_cached_date": "2026-12-21"
     },
     "91839216": {
       "addr": "open",
@@ -3543,10 +3489,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-08-10",
-      "days_added": 130,
+      "days_added": 133,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "91868673": {
       "addr": "open",
@@ -3599,8 +3545,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-13",
-      "days_reduced": 96,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 99,
+      "_cached_date": "2026-12-21"
     },
     "91896669": {
       "addr": "open",
@@ -3615,10 +3561,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-08-11",
-      "days_added": 129,
+      "days_added": 132,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "91901967": {
       "addr": "open",
@@ -3635,8 +3581,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-14",
-      "days_reduced": 34,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 37,
+      "_cached_date": "2026-12-21"
     },
     "91912287": {
       "addr": "open",
@@ -3797,8 +3743,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-13",
-      "days_reduced": 35,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 38,
+      "_cached_date": "2026-12-21"
     },
     "92067852": {
       "addr": "open",
@@ -3815,8 +3761,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-20",
-      "days_reduced": 28,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 31,
+      "_cached_date": "2026-12-21"
     },
     "92077839": {
       "addr": "open",
@@ -3851,8 +3797,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-13",
-      "days_reduced": 35,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 38,
+      "_cached_date": "2026-12-21"
     },
     "92115186": {
       "addr": "open",
@@ -3869,8 +3815,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-29",
-      "days_reduced": 80,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 83,
+      "_cached_date": "2026-12-21"
     },
     "92113137": {
       "addr": "open",
@@ -3923,8 +3869,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-18",
-      "days_reduced": 91,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 94,
+      "_cached_date": "2026-12-21"
     },
     "92168724": {
       "addr": "open",
@@ -3959,8 +3905,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-27",
-      "days_reduced": 21,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 24,
+      "_cached_date": "2026-12-21"
     },
     "92267919": {
       "addr": "open",
@@ -3995,8 +3941,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-01",
-      "days_reduced": 78,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 81,
+      "_cached_date": "2026-12-21"
     },
     "92258688": {
       "addr": "open",
@@ -4031,8 +3977,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-18",
-      "days_reduced": 30,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 33,
+      "_cached_date": "2026-12-21"
     },
     "92318850": {
       "addr": "open",
@@ -4049,8 +3995,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-02",
-      "days_reduced": 46,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 49,
+      "_cached_date": "2026-12-21"
     },
     "90003951": {
       "addr": "open",
@@ -4067,8 +4013,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-08-24",
-      "days_reduced": 116,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 119,
+      "_cached_date": "2026-12-21"
     },
     "92346984": {
       "addr": "open",
@@ -4121,8 +4067,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-26",
-      "days_reduced": 53,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 56,
+      "_cached_date": "2026-12-21"
     },
     "92399121": {
       "addr": "open",
@@ -4229,8 +4175,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-09",
-      "days_reduced": 39,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 42,
+      "_cached_date": "2026-12-21"
     },
     "92409639": {
       "addr": "open",
@@ -4245,10 +4191,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-08-26",
-      "days_added": 114,
+      "days_added": 117,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "92424624": {
       "addr": "open",
@@ -4265,8 +4211,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-16",
-      "days_reduced": 93,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 96,
+      "_cached_date": "2026-12-21"
     },
     "92439921": {
       "addr": "open",
@@ -4337,8 +4283,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-21",
-      "days_reduced": 88,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 91,
+      "_cached_date": "2026-12-21"
     },
     "92509848": {
       "addr": "open",
@@ -4355,8 +4301,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-27",
-      "days_reduced": 52,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 55,
+      "_cached_date": "2026-12-21"
     },
     "92495796": {
       "addr": "open",
@@ -4373,8 +4319,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-26",
-      "days_reduced": 53,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 56,
+      "_cached_date": "2026-12-21"
     },
     "92489802": {
       "addr": "open",
@@ -4407,10 +4353,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-01",
-      "days_added": 108,
+      "days_added": 111,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "88724373": {
       "addr": "open",
@@ -4427,8 +4373,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-01",
-      "days_reduced": 108,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 111,
+      "_cached_date": "2026-12-21"
     },
     "92581992": {
       "addr": "open",
@@ -4479,10 +4425,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-02",
-      "days_added": 107,
+      "days_added": 110,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "92615856": {
       "addr": "open",
@@ -4497,10 +4443,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-01",
-      "days_added": 108,
+      "days_added": 111,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "171935828": {
       "addr": "open",
@@ -4533,10 +4479,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-03",
-      "days_added": 106,
+      "days_added": 109,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "92679825": {
       "addr": "open",
@@ -4607,8 +4553,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-30",
-      "days_reduced": 79,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 82,
+      "_cached_date": "2026-12-21"
     },
     "92707647": {
       "addr": "open",
@@ -4641,10 +4587,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-07",
-      "days_added": 102,
+      "days_added": 105,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "92822511": {
       "addr": "open",
@@ -4659,10 +4605,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-07",
-      "days_added": 102,
+      "days_added": 105,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "165658118": {
       "addr": "open",
@@ -4679,8 +4625,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-26",
-      "days_reduced": 53,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 56,
+      "_cached_date": "2026-12-21"
     },
     "92854905": {
       "addr": "open",
@@ -4695,10 +4641,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-07",
-      "days_added": 102,
+      "days_added": 105,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "92891805": {
       "addr": "open",
@@ -4751,8 +4697,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-09",
-      "days_reduced": 100,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 103,
+      "_cached_date": "2026-12-21"
     },
     "92904468": {
       "addr": "open",
@@ -4769,8 +4715,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-28",
-      "days_reduced": 81,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 84,
+      "_cached_date": "2026-12-21"
     },
     "92988762": {
       "addr": "open",
@@ -4859,8 +4805,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-25",
-      "days_reduced": 23,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 26,
+      "_cached_date": "2026-12-21"
     },
     "172869437": {
       "addr": "open",
@@ -4877,26 +4823,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-19",
-      "days_reduced": 29,
-      "_cached_date": "2026-12-18"
-    },
-    "173868176": {
-      "addr": "open",
-      "price_str": "\u00a3300,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-09-14",
-      "days_added": 97,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
+      "days_reduced": 32,
+      "_cached_date": "2026-12-21"
     },
     "93197214": {
       "addr": "open",
@@ -4913,8 +4841,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-15",
-      "days_reduced": 64,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 67,
+      "_cached_date": "2026-12-21"
     },
     "92721660": {
       "addr": "open",
@@ -4931,8 +4859,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-17",
-      "days_reduced": 31,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 34,
+      "_cached_date": "2026-12-21"
     },
     "93231969": {
       "addr": "open",
@@ -4949,8 +4877,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-16",
-      "days_reduced": 93,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 96,
+      "_cached_date": "2026-12-21"
     },
     "87400947": {
       "addr": "open",
@@ -4965,10 +4893,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-08-06",
-      "days_added": 134,
+      "days_added": 137,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "89876451": {
       "addr": "open",
@@ -4985,26 +4913,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-19",
-      "days_reduced": 29,
-      "_cached_date": "2026-12-18"
-    },
-    "93251655": {
-      "addr": "open",
-      "price_str": "\u00a3400,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-09-17",
-      "days_added": 94,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
+      "days_reduced": 32,
+      "_cached_date": "2026-12-21"
     },
     "93182433": {
       "addr": "open",
@@ -5073,28 +4983,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-17",
-      "days_added": 92,
+      "days_added": 95,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
-    },
-    "93305733": {
-      "addr": "open",
-      "price_str": "\u00a3375,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-09-18",
-      "days_added": 93,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
+      "_cached_date": "2026-12-21"
     },
     "93295542": {
       "addr": "open",
@@ -5127,10 +5019,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-21",
-      "days_added": 88,
+      "days_added": 91,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "93383154": {
       "addr": "open",
@@ -5165,8 +5057,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-15",
-      "days_reduced": 64,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 67,
+      "_cached_date": "2026-12-21"
     },
     "92924433": {
       "addr": "open",
@@ -5255,8 +5147,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-22",
-      "days_reduced": 57,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 60,
+      "_cached_date": "2026-12-21"
     },
     "93563226": {
       "addr": "open",
@@ -5435,8 +5327,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-25",
-      "days_reduced": 84,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 87,
+      "_cached_date": "2026-12-21"
     },
     "93663093": {
       "addr": "open",
@@ -5453,8 +5345,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-01",
-      "days_reduced": 47,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 50,
+      "_cached_date": "2026-12-21"
     },
     "93652812": {
       "addr": "open",
@@ -5471,8 +5363,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-29",
-      "days_reduced": 50,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 53,
+      "_cached_date": "2026-12-21"
     },
     "171504920": {
       "addr": "open",
@@ -5487,10 +5379,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-28",
-      "days_added": 81,
+      "days_added": 84,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "93738768": {
       "addr": "open",
@@ -5505,10 +5397,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-30",
-      "days_added": 79,
+      "days_added": 82,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "93720483": {
       "addr": "open",
@@ -5523,10 +5415,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-29",
-      "days_added": 80,
+      "days_added": 83,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "93719832": {
       "addr": "open",
@@ -5559,10 +5451,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-29",
-      "days_added": 80,
+      "days_added": 83,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "93761874": {
       "addr": "open",
@@ -5634,24 +5526,6 @@
       "days_added": null,
       "reduced_date": "2026-10-20",
       "days_reduced": 61,
-      "_cached_date": "2026-12-20"
-    },
-    "93681171": {
-      "addr": "open",
-      "price_str": "\u00a3210,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR5 2ND",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-10-30",
-      "days_reduced": 51,
       "_cached_date": "2026-12-20"
     },
     "93662661": {
@@ -5793,10 +5667,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-01",
-      "days_added": 78,
+      "days_added": 81,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "93807759": {
       "addr": "open",
@@ -5813,8 +5687,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-04",
-      "days_reduced": 44,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 47,
+      "_cached_date": "2026-12-21"
     },
     "93855024": {
       "addr": "open",
@@ -5829,10 +5703,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-02",
-      "days_added": 77,
+      "days_added": 80,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "92693082": {
       "addr": "open",
@@ -5849,8 +5723,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-17",
-      "days_reduced": 62,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 65,
+      "_cached_date": "2026-12-21"
     },
     "93874845": {
       "addr": "open",
@@ -5868,24 +5742,6 @@
       "days_added": 79,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-20"
-    },
-    "174369506": {
-      "addr": "open",
-      "price_str": "\u00a3269,500",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Share of Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "Not listed",
-      "gr": "Not listed",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-10-05",
-      "days_reduced": 76,
       "_cached_date": "2026-12-20"
     },
     "93911190": {
@@ -5978,24 +5834,6 @@
       "days_reduced": 13,
       "_cached_date": "2026-12-20"
     },
-    "93847797": {
-      "addr": "open",
-      "price_str": "\u00a3290,000",
-      "beds": 2,
-      "propType": "flat",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-10-02",
-      "days_added": 79,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
-    },
     "93821382": {
       "addr": "open",
       "price_str": "\u00a3380,000",
@@ -6029,8 +5867,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-13",
-      "days_reduced": 66,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 69,
+      "_cached_date": "2026-12-21"
     },
     "92375667": {
       "addr": "open",
@@ -6047,8 +5885,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-19",
-      "days_reduced": 29,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 32,
+      "_cached_date": "2026-12-21"
     },
     "93965598": {
       "addr": "open",
@@ -6063,10 +5901,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-06",
-      "days_added": 73,
+      "days_added": 76,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94030068": {
       "addr": "open",
@@ -6081,10 +5919,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-07",
-      "days_added": 72,
+      "days_added": 75,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94011378": {
       "addr": "open",
@@ -6101,8 +5939,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-25",
-      "days_reduced": 23,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 26,
+      "_cached_date": "2026-12-21"
     },
     "94069443": {
       "addr": "open",
@@ -6117,10 +5955,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-08",
-      "days_added": 71,
+      "days_added": 74,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "93958926": {
       "addr": "open",
@@ -6137,8 +5975,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-08-04",
-      "days_reduced": 136,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 139,
+      "_cached_date": "2026-12-21"
     },
     "93966099": {
       "addr": "open",
@@ -6153,10 +5991,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-06-02",
-      "days_added": 199,
+      "days_added": 202,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94087761": {
       "addr": "open",
@@ -6405,10 +6243,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-10-13",
-      "days_added": 66,
+      "days_added": 69,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94228707": {
       "addr": "open",
@@ -6441,10 +6279,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-14",
-      "days_added": 65,
+      "days_added": 68,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "93990132": {
       "addr": "open",
@@ -6461,8 +6299,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-14",
-      "days_reduced": 65,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 68,
+      "_cached_date": "2026-12-21"
     },
     "94366917": {
       "addr": "open",
@@ -6479,8 +6317,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-06",
-      "days_reduced": 42,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 45,
+      "_cached_date": "2026-12-21"
     },
     "94401447": {
       "addr": "open",
@@ -6495,10 +6333,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-16",
-      "days_added": 63,
+      "days_added": 66,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94459890": {
       "addr": "open",
@@ -6515,8 +6353,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-15",
-      "days_reduced": 3,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 6,
+      "_cached_date": "2026-12-21"
     },
     "94498326": {
       "addr": "open",
@@ -6531,10 +6369,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-20",
-      "days_added": 59,
+      "days_added": 62,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "92607753": {
       "addr": "open",
@@ -6551,8 +6389,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-19",
-      "days_reduced": 60,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 63,
+      "_cached_date": "2026-12-21"
     },
     "94477434": {
       "addr": "open",
@@ -6855,10 +6693,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-21",
-      "days_added": 58,
+      "days_added": 61,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94551690": {
       "addr": "open",
@@ -6873,10 +6711,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-21",
-      "days_added": 58,
+      "days_added": 61,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94533387": {
       "addr": "open",
@@ -6893,8 +6731,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-26",
-      "days_reduced": 22,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 25,
+      "_cached_date": "2026-12-21"
     },
     "94577994": {
       "addr": "open",
@@ -6909,10 +6747,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-21",
-      "days_added": 58,
+      "days_added": 61,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94577964": {
       "addr": "open",
@@ -6927,10 +6765,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-21",
-      "days_added": 58,
+      "days_added": 61,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "92335851": {
       "addr": "open",
@@ -6947,8 +6785,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-26",
-      "days_reduced": 22,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 25,
+      "_cached_date": "2026-12-21"
     },
     "92014779": {
       "addr": "open",
@@ -7053,10 +6891,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-10-23",
-      "days_added": 56,
+      "days_added": 59,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94640817": {
       "addr": "open",
@@ -7071,10 +6909,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-10-23",
-      "days_added": 56,
+      "days_added": 59,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94673139": {
       "addr": "open",
@@ -7089,10 +6927,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-23",
-      "days_added": 56,
+      "days_added": 59,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94672773": {
       "addr": "open",
@@ -7109,8 +6947,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-07",
-      "days_reduced": 11,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 14,
+      "_cached_date": "2026-12-21"
     },
     "94664277": {
       "addr": "open",
@@ -7125,10 +6963,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-23",
-      "days_added": 56,
+      "days_added": 59,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94673142": {
       "addr": "open",
@@ -7166,24 +7004,6 @@
       "days_reduced": null,
       "_cached_date": "2026-12-20"
     },
-    "94619508": {
-      "addr": "open",
-      "price_str": "\u00a3400,000",
-      "beds": 2,
-      "propType": "terraced house",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR2 9LA",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-10-22",
-      "days_added": 59,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
-    },
     "167227286": {
       "addr": "open",
       "price_str": "\u00a3270,000",
@@ -7199,8 +7019,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-27",
-      "days_reduced": 52,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 55,
+      "_cached_date": "2026-12-21"
     },
     "94779849": {
       "addr": "open",
@@ -7215,10 +7035,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-10-27",
-      "days_added": 52,
+      "days_added": 55,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94698459": {
       "addr": "open",
@@ -7235,8 +7055,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-26",
-      "days_reduced": 53,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 56,
+      "_cached_date": "2026-12-21"
     },
     "94769544": {
       "addr": "open",
@@ -7287,10 +7107,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-27",
-      "days_added": 52,
+      "days_added": 55,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "92655618": {
       "addr": "open",
@@ -7307,8 +7127,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-02",
-      "days_reduced": 16,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 19,
+      "_cached_date": "2026-12-21"
     },
     "92073294": {
       "addr": "open",
@@ -7431,10 +7251,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-30",
-      "days_added": 49,
+      "days_added": 52,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94698741": {
       "addr": "open",
@@ -7451,8 +7271,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-16",
-      "days_reduced": 32,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 35,
+      "_cached_date": "2026-12-21"
     },
     "94698666": {
       "addr": "open",
@@ -7469,8 +7289,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-16",
-      "days_reduced": 32,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 35,
+      "_cached_date": "2026-12-21"
     },
     "94978116": {
       "addr": "open",
@@ -7485,10 +7305,10 @@
       "sc": "\u00a32,100 per annum",
       "gr": "Not listed",
       "added_date": "2026-10-31",
-      "days_added": 48,
+      "days_added": 51,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94989321": {
       "addr": "open",
@@ -7503,10 +7323,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-02",
-      "days_added": 46,
+      "days_added": 49,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95067285": {
       "addr": "open",
@@ -7521,10 +7341,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-03",
-      "days_added": 45,
+      "days_added": 48,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95120202": {
       "addr": "open",
@@ -7544,24 +7364,6 @@
       "days_reduced": null,
       "_cached_date": "2026-12-20"
     },
-    "95112657": {
-      "addr": "open",
-      "price_str": "\u00a3245,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "BN12 4AD",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-12-03",
-      "days_reduced": 15,
-      "_cached_date": "2026-12-18"
-    },
     "90545451": {
       "addr": "open",
       "price_str": "\u00a3375,000",
@@ -7575,10 +7377,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-04",
-      "days_added": 44,
+      "days_added": 47,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95106645": {
       "addr": "open",
@@ -7593,10 +7395,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-04",
-      "days_added": 44,
+      "days_added": 47,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95120418": {
       "addr": "open",
@@ -7611,10 +7413,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-10-19",
-      "days_added": 60,
+      "days_added": 63,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "93904167": {
       "addr": "open",
@@ -7629,10 +7431,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-05",
-      "days_added": 74,
+      "days_added": 77,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95150676": {
       "addr": "open",
@@ -7649,8 +7451,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-07",
-      "days_reduced": 11,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 14,
+      "_cached_date": "2026-12-21"
     },
     "95150199": {
       "addr": "open",
@@ -7667,8 +7469,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-07",
-      "days_reduced": 11,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 14,
+      "_cached_date": "2026-12-21"
     },
     "95142162": {
       "addr": "open",
@@ -7683,10 +7485,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-05",
-      "days_added": 43,
+      "days_added": 46,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95125863": {
       "addr": "open",
@@ -7739,8 +7541,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-10",
-      "days_reduced": 38,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 41,
+      "_cached_date": "2026-12-21"
     },
     "95163429": {
       "addr": "open",
@@ -8133,10 +7935,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-07",
-      "days_added": 41,
+      "days_added": 44,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95237259": {
       "addr": "open",
@@ -8169,10 +7971,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-09",
-      "days_added": 39,
+      "days_added": 42,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95270520": {
       "addr": "open",
@@ -8187,10 +7989,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-11-09",
-      "days_added": 39,
+      "days_added": 42,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95272824": {
       "addr": "open",
@@ -8243,8 +8045,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-08",
-      "days_reduced": 10,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 13,
+      "_cached_date": "2026-12-21"
     },
     "166334120": {
       "addr": "open",
@@ -8318,42 +8120,6 @@
       "days_reduced": null,
       "_cached_date": "2026-12-20"
     },
-    "95333745": {
-      "addr": "open",
-      "price_str": "\u00a3260,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-11-10",
-      "days_added": 40,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
-    },
-    "95333754": {
-      "addr": "open",
-      "price_str": "\u00a378,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-11-10",
-      "days_added": 40,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
-    },
     "95405718": {
       "addr": "open",
       "price_str": "\u00a3210,000",
@@ -8369,26 +8135,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-03",
-      "days_reduced": 15,
-      "_cached_date": "2026-12-18"
-    },
-    "95397909": {
-      "addr": "open",
-      "price_str": "\u00a3400,000",
-      "beds": 3,
-      "propType": "terraced house",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR2 0PE",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-11-12",
-      "days_added": 38,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
+      "days_reduced": 18,
+      "_cached_date": "2026-12-21"
     },
     "95397951": {
       "addr": "open",
@@ -8439,10 +8187,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-13",
-      "days_added": 35,
+      "days_added": 38,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "92398764": {
       "addr": "open",
@@ -8459,8 +8207,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-13",
-      "days_reduced": 35,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 38,
+      "_cached_date": "2026-12-21"
     },
     "95466879": {
       "addr": "open",
@@ -8475,10 +8223,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-13",
-      "days_added": 35,
+      "days_added": 38,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95464425": {
       "addr": "open",
@@ -8529,10 +8277,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-16",
-      "days_added": 32,
+      "days_added": 35,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95514933": {
       "addr": "open",
@@ -8547,10 +8295,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-16",
-      "days_added": 32,
+      "days_added": 35,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "174680192": {
       "addr": "open",
@@ -8567,8 +8315,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-16",
-      "days_reduced": 32,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 35,
+      "_cached_date": "2026-12-21"
     },
     "95537874": {
       "addr": "open",
@@ -8673,10 +8421,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-17",
-      "days_added": 31,
+      "days_added": 34,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95571534": {
       "addr": "open",
@@ -8691,10 +8439,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-17",
-      "days_added": 31,
+      "days_added": 34,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95542086": {
       "addr": "open",
@@ -8711,8 +8459,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-03",
-      "days_reduced": 45,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 48,
+      "_cached_date": "2026-12-21"
     },
     "95577057": {
       "addr": "open",
@@ -8722,42 +8470,6 @@
       "tenure": "Freehold",
       "lease_years": null,
       "postcode": "CR2 6AL",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-11-17",
-      "days_added": 33,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
-    },
-    "95576937": {
-      "addr": "open",
-      "price_str": "\u00a3126,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-11-17",
-      "days_added": 33,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
-    },
-    "95576898": {
-      "addr": "open",
-      "price_str": "\u00a3360,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR8 2AF",
       "prop_lat": null,
       "prop_lon": null,
       "sc": "N/A (Freehold)",
@@ -8817,10 +8529,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-18",
-      "days_added": 30,
+      "days_added": 33,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95609667": {
       "addr": "open",
@@ -8835,10 +8547,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-18",
-      "days_added": 30,
+      "days_added": 33,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95609526": {
       "addr": "open",
@@ -8853,10 +8565,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-18",
-      "days_added": 30,
+      "days_added": 33,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "171168911": {
       "addr": "open",
@@ -8873,8 +8585,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-18",
-      "days_reduced": 30,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 33,
+      "_cached_date": "2026-12-21"
     },
     "95609469": {
       "addr": "open",
@@ -8889,10 +8601,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-18",
-      "days_added": 30,
+      "days_added": 33,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "163001108": {
       "addr": "open",
@@ -8909,8 +8621,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-18",
-      "days_reduced": 30,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 33,
+      "_cached_date": "2026-12-21"
     },
     "95346990": {
       "addr": "open",
@@ -8925,10 +8637,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-11",
-      "days_added": 37,
+      "days_added": 40,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95589351": {
       "addr": "open",
@@ -8945,8 +8657,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-04",
-      "days_reduced": 44,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 47,
+      "_cached_date": "2026-12-21"
     },
     "95589354": {
       "addr": "open",
@@ -8961,10 +8673,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-08-21",
-      "days_added": 119,
+      "days_added": 122,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95592381": {
       "addr": "open",
@@ -8979,10 +8691,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-14",
-      "days_added": 65,
+      "days_added": 68,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95589357": {
       "addr": "open",
@@ -8997,10 +8709,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-08-25",
-      "days_added": 115,
+      "days_added": 118,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95649315": {
       "addr": "open",
@@ -9015,10 +8727,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-19",
-      "days_added": 29,
+      "days_added": 32,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95641470": {
       "addr": "open",
@@ -9033,10 +8745,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-19",
-      "days_added": 29,
+      "days_added": 32,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95639862": {
       "addr": "open",
@@ -9069,10 +8781,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-19",
-      "days_added": 29,
+      "days_added": 32,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95645409": {
       "addr": "open",
@@ -9141,10 +8853,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-21",
-      "days_added": 27,
+      "days_added": 30,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95708094": {
       "addr": "open",
@@ -9159,10 +8871,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-20",
-      "days_added": 28,
+      "days_added": 31,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95727882": {
       "addr": "open",
@@ -9267,10 +8979,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-24",
-      "days_added": 24,
+      "days_added": 27,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95808129": {
       "addr": "open",
@@ -9285,10 +8997,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-24",
-      "days_added": 24,
+      "days_added": 27,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95780100": {
       "addr": "open",
@@ -9303,10 +9015,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-24",
-      "days_added": 24,
+      "days_added": 27,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95811168": {
       "addr": "open",
@@ -9323,8 +9035,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-06-25",
-      "days_reduced": 176,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 179,
+      "_cached_date": "2026-12-21"
     },
     "94770711": {
       "addr": "open",
@@ -9341,8 +9053,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-24",
-      "days_reduced": 24,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 27,
+      "_cached_date": "2026-12-21"
     },
     "95780082": {
       "addr": "open",
@@ -9357,10 +9069,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-24",
-      "days_added": 24,
+      "days_added": 27,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95853675": {
       "addr": "open",
@@ -9393,10 +9105,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-26",
-      "days_added": 22,
+      "days_added": 25,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95891397": {
       "addr": "open",
@@ -9411,10 +9123,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-26",
-      "days_added": 22,
+      "days_added": 25,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95885871": {
       "addr": "open",
@@ -9429,10 +9141,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-26",
-      "days_added": 22,
+      "days_added": 25,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95882148": {
       "addr": "open",
@@ -9447,10 +9159,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-26",
-      "days_added": 22,
+      "days_added": 25,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95580441": {
       "addr": "open",
@@ -9467,8 +9179,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-26",
-      "days_reduced": 22,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 25,
+      "_cached_date": "2026-12-21"
     },
     "95881215": {
       "addr": "open",
@@ -9521,8 +9233,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-27",
-      "days_reduced": 21,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 24,
+      "_cached_date": "2026-12-21"
     },
     "95908845": {
       "addr": "open",
@@ -9537,10 +9249,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-27",
-      "days_added": 21,
+      "days_added": 24,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95907552": {
       "addr": "open",
@@ -9555,10 +9267,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-27",
-      "days_added": 21,
+      "days_added": 24,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95905368": {
       "addr": "open",
@@ -9573,10 +9285,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-27",
-      "days_added": 21,
+      "days_added": 24,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95923494": {
       "addr": "open",
@@ -9591,10 +9303,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-27",
-      "days_added": 21,
+      "days_added": 24,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "87063969": {
       "addr": "open",
@@ -9609,10 +9321,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-27",
-      "days_added": 21,
+      "days_added": 24,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "174878876": {
       "addr": "open",
@@ -9627,10 +9339,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-11-27",
-      "days_added": 21,
+      "days_added": 24,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95910858": {
       "addr": "open",
@@ -9647,8 +9359,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-27",
-      "days_reduced": 21,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 24,
+      "_cached_date": "2026-12-21"
     },
     "91025757": {
       "addr": "open",
@@ -9663,10 +9375,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-07-20",
-      "days_added": 151,
+      "days_added": 154,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95947359": {
       "addr": "open",
@@ -9737,8 +9449,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-06-24",
-      "days_reduced": 177,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 180,
+      "_cached_date": "2026-12-21"
     },
     "95798556": {
       "addr": "open",
@@ -9755,8 +9467,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-01",
-      "days_reduced": 17,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 20,
+      "_cached_date": "2026-12-21"
     },
     "93007638": {
       "addr": "open",
@@ -9771,10 +9483,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-09-10",
-      "days_added": 99,
+      "days_added": 102,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96095001": {
       "addr": "open",
@@ -9789,10 +9501,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-02",
-      "days_added": 16,
+      "days_added": 19,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96071484": {
       "addr": "open",
@@ -9807,10 +9519,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-02",
-      "days_added": 16,
+      "days_added": 19,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96059172": {
       "addr": "open",
@@ -9825,10 +9537,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-02",
-      "days_added": 16,
+      "days_added": 19,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96099258": {
       "addr": "open",
@@ -9843,10 +9555,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-11-02",
-      "days_added": 46,
+      "days_added": 49,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96080790": {
       "addr": "open",
@@ -9863,8 +9575,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-04",
-      "days_reduced": 14,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 17,
+      "_cached_date": "2026-12-21"
     },
     "96151305": {
       "addr": "open",
@@ -9884,24 +9596,6 @@
       "days_reduced": null,
       "_cached_date": "2026-12-20"
     },
-    "173625542": {
-      "addr": "open",
-      "price_str": "\u00a3400,000",
-      "beds": 2,
-      "propType": "terraced house",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "SM1 4FS",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-12-04",
-      "days_reduced": 14,
-      "_cached_date": "2026-12-18"
-    },
     "96133794": {
       "addr": "open",
       "price_str": "\u00a3310,000",
@@ -9915,10 +9609,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-12-03",
-      "days_added": 15,
+      "days_added": 18,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95483625": {
       "addr": "open",
@@ -9992,24 +9686,6 @@
       "days_reduced": null,
       "_cached_date": "2026-12-20"
     },
-    "87390903": {
-      "addr": "open",
-      "price_str": "\u00a3315,000",
-      "beds": 0,
-      "propType": "",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR5 2RB",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-10-13",
-      "days_reduced": 68,
-      "_cached_date": "2026-12-20"
-    },
     "96219519": {
       "addr": "open",
       "price_str": "\u00a3350,000",
@@ -10023,10 +9699,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-07",
-      "days_added": 11,
+      "days_added": 14,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96219294": {
       "addr": "open",
@@ -10041,10 +9717,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-07",
-      "days_added": 11,
+      "days_added": 14,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96205038": {
       "addr": "open",
@@ -10059,10 +9735,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-07",
-      "days_added": 11,
+      "days_added": 14,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96204684": {
       "addr": "open",
@@ -10113,10 +9789,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-08",
-      "days_added": 10,
+      "days_added": 13,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96232464": {
       "addr": "open",
@@ -10131,10 +9807,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-08",
-      "days_added": 10,
+      "days_added": 13,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96232473": {
       "addr": "open",
@@ -10149,10 +9825,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-08",
-      "days_added": 10,
+      "days_added": 13,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96232467": {
       "addr": "open",
@@ -10293,10 +9969,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-09",
-      "days_added": 9,
+      "days_added": 12,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96281766": {
       "addr": "open",
@@ -10311,10 +9987,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-09",
-      "days_added": 9,
+      "days_added": 12,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96346929": {
       "addr": "open",
@@ -10331,8 +10007,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-19",
-      "days_reduced": 29,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 32,
+      "_cached_date": "2026-12-21"
     },
     "96341007": {
       "addr": "open",
@@ -10365,10 +10041,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-11",
-      "days_added": 7,
+      "days_added": 10,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "91866186": {
       "addr": "open",
@@ -10385,8 +10061,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-11-10",
-      "days_reduced": 38,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 41,
+      "_cached_date": "2026-12-21"
     },
     "96367008": {
       "addr": "open",
@@ -10401,10 +10077,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-11",
-      "days_added": 7,
+      "days_added": 10,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "94192533": {
       "addr": "open",
@@ -10419,10 +10095,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-10-12",
-      "days_added": 67,
+      "days_added": 70,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "173001647": {
       "addr": "open",
@@ -10437,10 +10113,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-12-14",
-      "days_added": 4,
+      "days_added": 7,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "95280600": {
       "addr": "open",
@@ -10457,8 +10133,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-14",
-      "days_reduced": 4,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 7,
+      "_cached_date": "2026-12-21"
     },
     "96448596": {
       "addr": "open",
@@ -10473,10 +10149,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-14",
-      "days_added": 4,
+      "days_added": 7,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "173782079": {
       "addr": "open",
@@ -10493,8 +10169,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-14",
-      "days_reduced": 4,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 7,
+      "_cached_date": "2026-12-21"
     },
     "96435960": {
       "addr": "open",
@@ -10509,10 +10185,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-14",
-      "days_added": 4,
+      "days_added": 7,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96429246": {
       "addr": "open",
@@ -10529,8 +10205,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-09-18",
-      "days_reduced": 91,
-      "_cached_date": "2026-12-18"
+      "days_reduced": 94,
+      "_cached_date": "2026-12-21"
     },
     "96507921": {
       "addr": "open",
@@ -10636,9 +10312,9 @@
       "gr": "N/A",
       "added_date": null,
       "days_added": null,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "reduced_date": "2026-12-17",
+      "days_reduced": 4,
+      "_cached_date": "2026-12-21"
     },
     "96585831": {
       "addr": "open",
@@ -10653,10 +10329,10 @@
       "sc": "Not listed",
       "gr": "Not listed",
       "added_date": "2026-10-15",
-      "days_added": 64,
+      "days_added": 67,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96579636": {
       "addr": "open",
@@ -10670,11 +10346,11 @@
       "prop_lon": null,
       "sc": "N/A (Freehold)",
       "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
+      "added_date": "2026-12-18",
+      "days_added": 3,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96568617": {
       "addr": "open",
@@ -10688,11 +10364,11 @@
       "prop_lon": null,
       "sc": "N/A (Freehold)",
       "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
+      "added_date": "2026-12-17",
+      "days_added": 4,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96563337": {
       "addr": "open",
@@ -10706,11 +10382,11 @@
       "prop_lon": null,
       "sc": "N/A (Freehold)",
       "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
+      "added_date": "2026-12-17",
+      "days_added": 4,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-18"
+      "_cached_date": "2026-12-21"
     },
     "96610617": {
       "addr": "open",
@@ -10765,6 +10441,240 @@
       "reduced_date": null,
       "days_reduced": null,
       "_cached_date": "2026-12-20"
+    },
+    "173340872": {
+      "addr": "open",
+      "price_str": "\u00a3320,000",
+      "beds": 2,
+      "propType": "flat",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "SM2 5BQ",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": null,
+      "days_added": null,
+      "reduced_date": null,
+      "days_reduced": null,
+      "_cached_date": "2026-12-21"
+    },
+    "96631155": {
+      "addr": "open",
+      "price_str": "\u00a3350,000",
+      "beds": 2,
+      "propType": "ground floor flat",
+      "tenure": "Share of Freehold",
+      "lease_years": null,
+      "postcode": "SM2 5BN",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "Not listed",
+      "gr": "Not listed",
+      "added_date": null,
+      "days_added": null,
+      "reduced_date": null,
+      "days_reduced": null,
+      "_cached_date": "2026-12-21"
+    },
+    "96625707": {
+      "addr": "open",
+      "price_str": "\u00a3350,000",
+      "beds": 2,
+      "propType": "flat",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "KT17 2JE",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": null,
+      "days_added": null,
+      "reduced_date": null,
+      "days_reduced": null,
+      "_cached_date": "2026-12-21"
+    },
+    "96636621": {
+      "addr": "open",
+      "price_str": "\u00a3300,000",
+      "beds": 2,
+      "propType": "apartment",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "CR8 2AF",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": "2026-09-14",
+      "days_added": 98,
+      "reduced_date": null,
+      "days_reduced": null,
+      "_cached_date": "2026-12-21"
+    },
+    "96636867": {
+      "addr": "open",
+      "price_str": "\u00a3360,000",
+      "beds": 2,
+      "propType": "flat",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "CR8 2AF",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": null,
+      "days_added": null,
+      "reduced_date": null,
+      "days_reduced": null,
+      "_cached_date": "2026-12-21"
+    },
+    "96636294": {
+      "addr": "open",
+      "price_str": "\u00a3260,000",
+      "beds": 2,
+      "propType": "apartment",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "CR8 2AF",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": "2026-11-10",
+      "days_added": 41,
+      "reduced_date": null,
+      "days_reduced": null,
+      "_cached_date": "2026-12-21"
+    },
+    "96636516": {
+      "addr": "open",
+      "price_str": "\u00a3269,500",
+      "beds": 2,
+      "propType": "apartment",
+      "tenure": "Share of Freehold",
+      "lease_years": null,
+      "postcode": "CR8 2AF",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "Not listed",
+      "gr": "Not listed",
+      "added_date": null,
+      "days_added": null,
+      "reduced_date": "2026-10-05",
+      "days_reduced": 77,
+      "_cached_date": "2026-12-21"
+    },
+    "96636309": {
+      "addr": "open",
+      "price_str": "\u00a3290,000",
+      "beds": 2,
+      "propType": "flat",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "CR8 2AF",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": "2026-10-02",
+      "days_added": 80,
+      "reduced_date": null,
+      "days_reduced": null,
+      "_cached_date": "2026-12-21"
+    },
+    "96636783": {
+      "addr": "open",
+      "price_str": "\u00a3375,000",
+      "beds": 2,
+      "propType": "apartment",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "CR8 2AF",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": "2026-09-18",
+      "days_added": 94,
+      "reduced_date": null,
+      "days_reduced": null,
+      "_cached_date": "2026-12-21"
+    },
+    "90494256": {
+      "addr": "open",
+      "price_str": "\u00a3300,000",
+      "beds": 2,
+      "propType": "flat",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "CR8 2HA",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": null,
+      "days_added": null,
+      "reduced_date": "2026-08-25",
+      "days_reduced": 118,
+      "_cached_date": "2026-12-21"
+    },
+    "96636453": {
+      "addr": "open",
+      "price_str": "\u00a3390,000",
+      "beds": 2,
+      "propType": "apartment",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "CR8 2AF",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": null,
+      "days_added": null,
+      "reduced_date": "2026-07-14",
+      "days_reduced": 160,
+      "_cached_date": "2026-12-21"
+    },
+    "96636279": {
+      "addr": "open",
+      "price_str": "\u00a3399,500",
+      "beds": 3,
+      "propType": "apartment",
+      "tenure": "Share of Freehold",
+      "lease_years": null,
+      "postcode": "CR8 2AF",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "Not listed",
+      "gr": "Not listed",
+      "added_date": "2026-06-19",
+      "days_added": 185,
+      "reduced_date": null,
+      "days_reduced": null,
+      "_cached_date": "2026-12-21"
+    },
+    "96636615": {
+      "addr": "open",
+      "price_str": "\u00a3350,000",
+      "beds": 2,
+      "propType": "flat",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "CR8 2AF",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": null,
+      "days_added": null,
+      "reduced_date": "2026-02-02",
+      "days_reduced": 322,
+      "_cached_date": "2026-12-21"
     }
   }
 }
