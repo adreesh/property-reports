@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21 18:14 UTC",
-  "count": 593,
+  "date": "2026-12-22 16:12 UTC",
+  "count": 586,
   "properties": {
     "174690470": {
       "addr": "open",
@@ -2000,24 +2000,6 @@
       "days_reduced": null,
       "_cached_date": "2026-12-20"
     },
-    "90646614": {
-      "addr": "open",
-      "price_str": "\u00a3375,000",
-      "beds": 3,
-      "propType": "flat",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "SM1 1HF",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-09-25",
-      "days_reduced": 87,
-      "_cached_date": "2026-12-21"
-    },
     "90664689": {
       "addr": "open",
       "price_str": "\u00a3300,000",
@@ -2268,24 +2250,6 @@
       "days_added": 153,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-21"
-    },
-    "173786795": {
-      "addr": "open",
-      "price_str": "\u00a3325,000",
-      "beds": 2,
-      "propType": "maisonette",
-      "tenure": "Share of Freehold",
-      "lease_years": null,
-      "postcode": "SM7 2NL",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "Not listed",
-      "gr": "Not listed",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-11-06",
-      "days_reduced": 45,
       "_cached_date": "2026-12-21"
     },
     "91164870": {
@@ -2592,24 +2556,6 @@
       "days_added": null,
       "reduced_date": "2026-08-03",
       "days_reduced": 139,
-      "_cached_date": "2026-12-20"
-    },
-    "88176162": {
-      "addr": "open",
-      "price_str": "\u00a3400,000",
-      "beds": 3,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "CR5 2BJ",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-05-07",
-      "days_added": 227,
-      "reduced_date": null,
-      "days_reduced": null,
       "_cached_date": "2026-12-20"
     },
     "88034793": {
@@ -3943,24 +3889,6 @@
       "reduced_date": "2026-10-01",
       "days_reduced": 81,
       "_cached_date": "2026-12-21"
-    },
-    "92258688": {
-      "addr": "open",
-      "price_str": "\u00a3300,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Share of Freehold",
-      "lease_years": null,
-      "postcode": "CR5 2ND",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "Not listed",
-      "gr": "Not listed",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-11-06",
-      "days_reduced": 44,
-      "_cached_date": "2026-12-20"
     },
     "92313594": {
       "addr": "open",
@@ -5942,24 +5870,6 @@
       "days_reduced": 26,
       "_cached_date": "2026-12-21"
     },
-    "94069443": {
-      "addr": "open",
-      "price_str": "\u00a3300,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "SM1 4SY",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-10-08",
-      "days_added": 74,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-21"
-    },
     "93958926": {
       "addr": "open",
       "price_str": "\u00a3385,000",
@@ -6230,24 +6140,6 @@
       "days_reduced": null,
       "_cached_date": "2026-12-20"
     },
-    "94252623": {
-      "addr": "open",
-      "price_str": "\u00a3265,000",
-      "beds": 2,
-      "propType": "apartment",
-      "tenure": "Share of Freehold",
-      "lease_years": null,
-      "postcode": "SM1 4SY",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "Not listed",
-      "gr": "Not listed",
-      "added_date": "2026-10-13",
-      "days_added": 69,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-21"
-    },
     "94228707": {
       "addr": "open",
       "price_str": "\u00a3300,000",
@@ -6498,24 +6390,6 @@
       "days_added": 65,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-20"
-    },
-    "94389585": {
-      "addr": "open",
-      "price_str": "\u00a3375,000",
-      "beds": 2,
-      "propType": "flat",
-      "tenure": "Share of Freehold",
-      "lease_years": null,
-      "postcode": "CR5 2NJ",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "Not listed",
-      "gr": "Not listed",
-      "added_date": null,
-      "days_added": null,
-      "reduced_date": "2026-11-17",
-      "days_reduced": 33,
       "_cached_date": "2026-12-20"
     },
     "94354947": {
@@ -6832,24 +6706,6 @@
       "tenure": "Freehold",
       "lease_years": null,
       "postcode": "CR2 0BJ",
-      "prop_lat": null,
-      "prop_lon": null,
-      "sc": "N/A (Freehold)",
-      "gr": "N/A",
-      "added_date": "2026-10-21",
-      "days_added": 60,
-      "reduced_date": null,
-      "days_reduced": null,
-      "_cached_date": "2026-12-20"
-    },
-    "94543146": {
-      "addr": "open",
-      "price_str": "\u00a3375,000",
-      "beds": 2,
-      "propType": "end of terrace house",
-      "tenure": "Freehold",
-      "lease_years": null,
-      "postcode": "SM6 9ES",
       "prop_lat": null,
       "prop_lon": null,
       "sc": "N/A (Freehold)",
@@ -10221,10 +10077,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-23",
-      "days_added": 57,
+      "days_added": 60,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-19"
+      "_cached_date": "2026-12-22"
     },
     "96519633": {
       "addr": "open",
@@ -10239,10 +10095,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-16",
-      "days_added": 3,
+      "days_added": 6,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-19"
+      "_cached_date": "2026-12-22"
     },
     "171410702": {
       "addr": "open",
@@ -10259,8 +10115,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-05",
-      "days_reduced": 75,
-      "_cached_date": "2026-12-19"
+      "days_reduced": 78,
+      "_cached_date": "2026-12-22"
     },
     "96510780": {
       "addr": "open",
@@ -10275,10 +10131,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-16",
-      "days_added": 3,
+      "days_added": 6,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-19"
+      "_cached_date": "2026-12-22"
     },
     "89558019": {
       "addr": "open",
@@ -10400,11 +10256,11 @@
       "prop_lon": null,
       "sc": "N/A (Freehold)",
       "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
+      "added_date": "2026-12-19",
+      "days_added": 3,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-19"
+      "_cached_date": "2026-12-22"
     },
     "96600837": {
       "addr": "open",
@@ -10418,11 +10274,11 @@
       "prop_lon": null,
       "sc": "N/A (Freehold)",
       "gr": "N/A",
-      "added_date": null,
-      "days_added": null,
+      "added_date": "2026-12-18",
+      "days_added": 4,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-19"
+      "_cached_date": "2026-12-22"
     },
     "96611883": {
       "addr": "open",
@@ -10675,6 +10531,24 @@
       "reduced_date": "2026-02-02",
       "days_reduced": 322,
       "_cached_date": "2026-12-21"
+    },
+    "94739928": {
+      "addr": "open",
+      "price_str": "\u00a3399,995",
+      "beds": 3,
+      "propType": "terraced house",
+      "tenure": "Freehold",
+      "lease_years": null,
+      "postcode": "CR0 4HA",
+      "prop_lat": null,
+      "prop_lon": null,
+      "sc": "N/A (Freehold)",
+      "gr": "N/A",
+      "added_date": null,
+      "days_added": null,
+      "reduced_date": null,
+      "days_reduced": null,
+      "_cached_date": "2026-12-22"
     }
   }
 }
