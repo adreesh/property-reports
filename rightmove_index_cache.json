@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27 15:43 UTC",
+  "date": "2026-12-28 19:29 UTC",
   "count": 607,
   "properties": {
     "174690470": {
@@ -9861,10 +9861,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-10-23",
-      "days_added": 63,
+      "days_added": 66,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-25"
+      "_cached_date": "2026-12-28"
     },
     "96519633": {
       "addr": "open",
@@ -9879,10 +9879,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-16",
-      "days_added": 9,
+      "days_added": 12,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-25"
+      "_cached_date": "2026-12-28"
     },
     "171410702": {
       "addr": "open",
@@ -9899,8 +9899,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-10-05",
-      "days_reduced": 81,
-      "_cached_date": "2026-12-25"
+      "days_reduced": 84,
+      "_cached_date": "2026-12-28"
     },
     "96510780": {
       "addr": "open",
@@ -9915,10 +9915,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-16",
-      "days_added": 9,
+      "days_added": 12,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-25"
+      "_cached_date": "2026-12-28"
     },
     "89558019": {
       "addr": "open",
@@ -10041,10 +10041,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-19",
-      "days_added": 6,
+      "days_added": 9,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-25"
+      "_cached_date": "2026-12-28"
     },
     "96600837": {
       "addr": "open",
@@ -10059,10 +10059,10 @@
       "sc": "N/A (Freehold)",
       "gr": "N/A",
       "added_date": "2026-12-18",
-      "days_added": 7,
+      "days_added": 10,
       "reduced_date": null,
       "days_reduced": null,
-      "_cached_date": "2026-12-25"
+      "_cached_date": "2026-12-28"
     },
     "96611883": {
       "addr": "open",
@@ -10295,8 +10295,8 @@
       "added_date": null,
       "days_added": null,
       "reduced_date": "2026-12-22",
-      "days_reduced": 3,
-      "_cached_date": "2026-12-25"
+      "days_reduced": 6,
+      "_cached_date": "2026-12-28"
     },
     "96695058": {
       "addr": "open",
